@@ -471,6 +471,7 @@
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/whysuraj02/leetcode/tree/master/0020-valid-parentheses) |
+| [0155-min-stack](https://github.com/whysuraj02/leetcode/tree/master/0155-min-stack) |
 | [0316-remove-duplicate-letters](https://github.com/whysuraj02/leetcode/tree/master/0316-remove-duplicate-letters) |
 | [2000-reverse-prefix-of-word](https://github.com/whysuraj02/leetcode/tree/master/2000-reverse-prefix-of-word) |
 ## Quickselect
@@ -527,4 +528,8 @@
 |  |
 | ------- |
 | [0316-remove-duplicate-letters](https://github.com/whysuraj02/leetcode/tree/master/0316-remove-duplicate-letters) |
+## Design
+|  |
+| ------- |
+| [0155-min-stack](https://github.com/whysuraj02/leetcode/tree/master/0155-min-stack) |
 <!---LeetCode Topics End-->
