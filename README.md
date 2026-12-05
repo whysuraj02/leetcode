@@ -220,6 +220,7 @@
 | [2404-most-frequent-even-element](https://github.com/whysuraj02/leetcode/tree/master/2404-most-frequent-even-element) |
 | [2554-maximum-number-of-integers-to-choose-from-a-range-i](https://github.com/whysuraj02/leetcode/tree/master/2554-maximum-number-of-integers-to-choose-from-a-range-i) |
 | [2733-neither-minimum-nor-maximum](https://github.com/whysuraj02/leetcode/tree/master/2733-neither-minimum-nor-maximum) |
+| [3217-delete-nodes-from-linked-list-present-in-array](https://github.com/whysuraj02/leetcode/tree/master/3217-delete-nodes-from-linked-list-present-in-array) |
 | [3718-smallest-missing-multiple-of-k](https://github.com/whysuraj02/leetcode/tree/master/3718-smallest-missing-multiple-of-k) |
 ## Hash Table
 |  |
@@ -276,6 +277,7 @@
 | [2352-equal-row-and-column-pairs](https://github.com/whysuraj02/leetcode/tree/master/2352-equal-row-and-column-pairs) |
 | [2404-most-frequent-even-element](https://github.com/whysuraj02/leetcode/tree/master/2404-most-frequent-even-element) |
 | [2554-maximum-number-of-integers-to-choose-from-a-range-i](https://github.com/whysuraj02/leetcode/tree/master/2554-maximum-number-of-integers-to-choose-from-a-range-i) |
+| [3217-delete-nodes-from-linked-list-present-in-array](https://github.com/whysuraj02/leetcode/tree/master/3217-delete-nodes-from-linked-list-present-in-array) |
 | [3718-smallest-missing-multiple-of-k](https://github.com/whysuraj02/leetcode/tree/master/3718-smallest-missing-multiple-of-k) |
 ## Sorting
 |  |
@@ -518,6 +520,7 @@
 | [0203-remove-linked-list-elements](https://github.com/whysuraj02/leetcode/tree/master/0203-remove-linked-list-elements) |
 | [0876-middle-of-the-linked-list](https://github.com/whysuraj02/leetcode/tree/master/0876-middle-of-the-linked-list) |
 | [2095-delete-the-middle-node-of-a-linked-list](https://github.com/whysuraj02/leetcode/tree/master/2095-delete-the-middle-node-of-a-linked-list) |
+| [3217-delete-nodes-from-linked-list-present-in-array](https://github.com/whysuraj02/leetcode/tree/master/3217-delete-nodes-from-linked-list-present-in-array) |
 ## Bucket Sort
 |  |
 | ------- |
