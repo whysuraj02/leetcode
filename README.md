@@ -377,6 +377,7 @@
 | ------- |
 | [0043-multiply-strings](https://github.com/whysuraj02/leetcode/tree/master/0043-multiply-strings) |
 | [0067-add-binary](https://github.com/whysuraj02/leetcode/tree/master/0067-add-binary) |
+| [1603-design-parking-system](https://github.com/whysuraj02/leetcode/tree/master/1603-design-parking-system) |
 | [2352-equal-row-and-column-pairs](https://github.com/whysuraj02/leetcode/tree/master/2352-equal-row-and-column-pairs) |
 ## Recursion
 |  |
@@ -441,6 +442,7 @@
 | [1394-find-lucky-integer-in-an-array](https://github.com/whysuraj02/leetcode/tree/master/1394-find-lucky-integer-in-an-array) |
 | [1399-count-largest-group](https://github.com/whysuraj02/leetcode/tree/master/1399-count-largest-group) |
 | [1512-number-of-good-pairs](https://github.com/whysuraj02/leetcode/tree/master/1512-number-of-good-pairs) |
+| [1603-design-parking-system](https://github.com/whysuraj02/leetcode/tree/master/1603-design-parking-system) |
 | [1657-determine-if-two-strings-are-close](https://github.com/whysuraj02/leetcode/tree/master/1657-determine-if-two-strings-are-close) |
 | [2006-count-number-of-pairs-with-absolute-difference-k](https://github.com/whysuraj02/leetcode/tree/master/2006-count-number-of-pairs-with-absolute-difference-k) |
 | [2284-sender-with-largest-word-count](https://github.com/whysuraj02/leetcode/tree/master/2284-sender-with-largest-word-count) |
@@ -550,4 +552,5 @@
 |  |
 | ------- |
 | [0155-min-stack](https://github.com/whysuraj02/leetcode/tree/master/0155-min-stack) |
+| [1603-design-parking-system](https://github.com/whysuraj02/leetcode/tree/master/1603-design-parking-system) |
 <!---LeetCode Topics End-->
