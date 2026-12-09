@@ -188,6 +188,7 @@
 | [0628-maximum-product-of-three-numbers](https://github.com/whysuraj02/leetcode/tree/master/0628-maximum-product-of-three-numbers) |
 | [0697-degree-of-an-array](https://github.com/whysuraj02/leetcode/tree/master/0697-degree-of-an-array) |
 | [0704-binary-search](https://github.com/whysuraj02/leetcode/tree/master/0704-binary-search) |
+| [0705-design-hashset](https://github.com/whysuraj02/leetcode/tree/master/0705-design-hashset) |
 | [0724-find-pivot-index](https://github.com/whysuraj02/leetcode/tree/master/0724-find-pivot-index) |
 | [0747-largest-number-at-least-twice-of-others](https://github.com/whysuraj02/leetcode/tree/master/0747-largest-number-at-least-twice-of-others) |
 | [0819-most-common-word](https://github.com/whysuraj02/leetcode/tree/master/0819-most-common-word) |
@@ -254,6 +255,7 @@
 | [0575-distribute-candies](https://github.com/whysuraj02/leetcode/tree/master/0575-distribute-candies) |
 | [0594-longest-harmonious-subsequence](https://github.com/whysuraj02/leetcode/tree/master/0594-longest-harmonious-subsequence) |
 | [0697-degree-of-an-array](https://github.com/whysuraj02/leetcode/tree/master/0697-degree-of-an-array) |
+| [0705-design-hashset](https://github.com/whysuraj02/leetcode/tree/master/0705-design-hashset) |
 | [0771-jewels-and-stones](https://github.com/whysuraj02/leetcode/tree/master/0771-jewels-and-stones) |
 | [0819-most-common-word](https://github.com/whysuraj02/leetcode/tree/master/0819-most-common-word) |
 | [0884-uncommon-words-from-two-sentences](https://github.com/whysuraj02/leetcode/tree/master/0884-uncommon-words-from-two-sentences) |
@@ -523,6 +525,7 @@
 | [0082-remove-duplicates-from-sorted-list-ii](https://github.com/whysuraj02/leetcode/tree/master/0082-remove-duplicates-from-sorted-list-ii) |
 | [0083-remove-duplicates-from-sorted-list](https://github.com/whysuraj02/leetcode/tree/master/0083-remove-duplicates-from-sorted-list) |
 | [0203-remove-linked-list-elements](https://github.com/whysuraj02/leetcode/tree/master/0203-remove-linked-list-elements) |
+| [0705-design-hashset](https://github.com/whysuraj02/leetcode/tree/master/0705-design-hashset) |
 | [0876-middle-of-the-linked-list](https://github.com/whysuraj02/leetcode/tree/master/0876-middle-of-the-linked-list) |
 | [2095-delete-the-middle-node-of-a-linked-list](https://github.com/whysuraj02/leetcode/tree/master/2095-delete-the-middle-node-of-a-linked-list) |
 | [3217-delete-nodes-from-linked-list-present-in-array](https://github.com/whysuraj02/leetcode/tree/master/3217-delete-nodes-from-linked-list-present-in-array) |
@@ -552,5 +555,10 @@
 |  |
 | ------- |
 | [0155-min-stack](https://github.com/whysuraj02/leetcode/tree/master/0155-min-stack) |
+| [0705-design-hashset](https://github.com/whysuraj02/leetcode/tree/master/0705-design-hashset) |
 | [1603-design-parking-system](https://github.com/whysuraj02/leetcode/tree/master/1603-design-parking-system) |
+## Hash Function
+|  |
+| ------- |
+| [0705-design-hashset](https://github.com/whysuraj02/leetcode/tree/master/0705-design-hashset) |
 <!---LeetCode Topics End-->
