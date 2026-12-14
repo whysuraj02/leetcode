@@ -9,12 +9,13 @@ class Solution:
         curr = head
         prev = None
         while curr is not None:
-            if curr.val in my_set and prev is None:
-                head = curr.next
-                curr = curr.next
-            elif curr.val in my_set and prev is not None:
-                prev.next = curr.next
-                curr = curr.next
+            if curr.val in my_set:
+                if prev is None:
+                    head = curr.next
+                    curr = curr.next
+                else:
+                    prev.next = curr.next
+                    curr = curr.next
             else:
                 prev = curr
                 curr = curr.next
