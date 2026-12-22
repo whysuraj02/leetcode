@@ -15,8 +15,8 @@ select  first_course,
         second_course,
         count(*) as transition_count
         from cte2
-        where second_course is not null
         group by first_course,second_course
+        having second_course is not null
         order by transition_count desc,
                  first_course asc,
                  second_course asc;
