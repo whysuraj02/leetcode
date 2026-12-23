@@ -208,6 +208,7 @@
 | [0705-design-hashset](https://github.com/whysuraj02/leetcode/tree/master/0705-design-hashset) |
 | [0724-find-pivot-index](https://github.com/whysuraj02/leetcode/tree/master/0724-find-pivot-index) |
 | [0747-largest-number-at-least-twice-of-others](https://github.com/whysuraj02/leetcode/tree/master/0747-largest-number-at-least-twice-of-others) |
+| [0817-linked-list-components](https://github.com/whysuraj02/leetcode/tree/master/0817-linked-list-components) |
 | [0819-most-common-word](https://github.com/whysuraj02/leetcode/tree/master/0819-most-common-word) |
 | [0881-boats-to-save-people](https://github.com/whysuraj02/leetcode/tree/master/0881-boats-to-save-people) |
 | [0893-groups-of-special-equivalent-strings](https://github.com/whysuraj02/leetcode/tree/master/0893-groups-of-special-equivalent-strings) |
@@ -280,6 +281,7 @@
 | [0697-degree-of-an-array](https://github.com/whysuraj02/leetcode/tree/master/0697-degree-of-an-array) |
 | [0705-design-hashset](https://github.com/whysuraj02/leetcode/tree/master/0705-design-hashset) |
 | [0771-jewels-and-stones](https://github.com/whysuraj02/leetcode/tree/master/0771-jewels-and-stones) |
+| [0817-linked-list-components](https://github.com/whysuraj02/leetcode/tree/master/0817-linked-list-components) |
 | [0819-most-common-word](https://github.com/whysuraj02/leetcode/tree/master/0819-most-common-word) |
 | [0884-uncommon-words-from-two-sentences](https://github.com/whysuraj02/leetcode/tree/master/0884-uncommon-words-from-two-sentences) |
 | [0893-groups-of-special-equivalent-strings](https://github.com/whysuraj02/leetcode/tree/master/0893-groups-of-special-equivalent-strings) |
@@ -574,6 +576,7 @@
 | [0234-palindrome-linked-list](https://github.com/whysuraj02/leetcode/tree/master/0234-palindrome-linked-list) |
 | [0237-delete-node-in-a-linked-list](https://github.com/whysuraj02/leetcode/tree/master/0237-delete-node-in-a-linked-list) |
 | [0705-design-hashset](https://github.com/whysuraj02/leetcode/tree/master/0705-design-hashset) |
+| [0817-linked-list-components](https://github.com/whysuraj02/leetcode/tree/master/0817-linked-list-components) |
 | [0876-middle-of-the-linked-list](https://github.com/whysuraj02/leetcode/tree/master/0876-middle-of-the-linked-list) |
 | [2095-delete-the-middle-node-of-a-linked-list](https://github.com/whysuraj02/leetcode/tree/master/2095-delete-the-middle-node-of-a-linked-list) |
 | [2130-maximum-twin-sum-of-a-linked-list](https://github.com/whysuraj02/leetcode/tree/master/2130-maximum-twin-sum-of-a-linked-list) |
