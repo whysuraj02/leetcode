@@ -436,6 +436,7 @@
 | [0268-missing-number](https://github.com/whysuraj02/leetcode/tree/master/0268-missing-number) |
 | [0287-find-the-duplicate-number](https://github.com/whysuraj02/leetcode/tree/master/0287-find-the-duplicate-number) |
 | [0389-find-the-difference](https://github.com/whysuraj02/leetcode/tree/master/0389-find-the-difference) |
+| [2220-minimum-bit-flips-to-convert-number](https://github.com/whysuraj02/leetcode/tree/master/2220-minimum-bit-flips-to-convert-number) |
 | [2351-first-letter-to-appear-twice](https://github.com/whysuraj02/leetcode/tree/master/2351-first-letter-to-appear-twice) |
 ## Binary Search
 |  |
