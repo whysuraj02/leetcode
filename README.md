@@ -199,6 +199,7 @@
 | [0414-third-maximum-number](https://github.com/whysuraj02/leetcode/tree/master/0414-third-maximum-number) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/whysuraj02/leetcode/tree/master/0442-find-all-duplicates-in-an-array) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/whysuraj02/leetcode/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
+| [0496-next-greater-element-i](https://github.com/whysuraj02/leetcode/tree/master/0496-next-greater-element-i) |
 | [0506-relative-ranks](https://github.com/whysuraj02/leetcode/tree/master/0506-relative-ranks) |
 | [0524-longest-word-in-dictionary-through-deleting](https://github.com/whysuraj02/leetcode/tree/master/0524-longest-word-in-dictionary-through-deleting) |
 | [0532-k-diff-pairs-in-an-array](https://github.com/whysuraj02/leetcode/tree/master/0532-k-diff-pairs-in-an-array) |
@@ -283,6 +284,7 @@
 | [0442-find-all-duplicates-in-an-array](https://github.com/whysuraj02/leetcode/tree/master/0442-find-all-duplicates-in-an-array) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/whysuraj02/leetcode/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0451-sort-characters-by-frequency](https://github.com/whysuraj02/leetcode/tree/master/0451-sort-characters-by-frequency) |
+| [0496-next-greater-element-i](https://github.com/whysuraj02/leetcode/tree/master/0496-next-greater-element-i) |
 | [0532-k-diff-pairs-in-an-array](https://github.com/whysuraj02/leetcode/tree/master/0532-k-diff-pairs-in-an-array) |
 | [0560-subarray-sum-equals-k](https://github.com/whysuraj02/leetcode/tree/master/0560-subarray-sum-equals-k) |
 | [0575-distribute-candies](https://github.com/whysuraj02/leetcode/tree/master/0575-distribute-candies) |
@@ -552,6 +554,7 @@
 | [0155-min-stack](https://github.com/whysuraj02/leetcode/tree/master/0155-min-stack) |
 | [0234-palindrome-linked-list](https://github.com/whysuraj02/leetcode/tree/master/0234-palindrome-linked-list) |
 | [0316-remove-duplicate-letters](https://github.com/whysuraj02/leetcode/tree/master/0316-remove-duplicate-letters) |
+| [0496-next-greater-element-i](https://github.com/whysuraj02/leetcode/tree/master/0496-next-greater-element-i) |
 | [2000-reverse-prefix-of-word](https://github.com/whysuraj02/leetcode/tree/master/2000-reverse-prefix-of-word) |
 | [2130-maximum-twin-sum-of-a-linked-list](https://github.com/whysuraj02/leetcode/tree/master/2130-maximum-twin-sum-of-a-linked-list) |
 ## Quickselect
@@ -628,6 +631,7 @@
 |  |
 | ------- |
 | [0316-remove-duplicate-letters](https://github.com/whysuraj02/leetcode/tree/master/0316-remove-duplicate-letters) |
+| [0496-next-greater-element-i](https://github.com/whysuraj02/leetcode/tree/master/0496-next-greater-element-i) |
 ## Design
 |  |
 | ------- |
